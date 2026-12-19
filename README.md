@@ -1,5 +1,11 @@
 # Google SERP Without a Browser: `/xhtml`, `gbv=1`, and Country Hosts (`adtest=preview`)
 
+<p align="center">
+  <a href="https://dataimpulse.com/?aff=bac5d002-33e1-491f-858a-6ca850abbbb0&utm_source=github&utm_medium=banner&utm_campaign=google-serp-nobrowser">
+    <img src="assets/dataimpulse-banner.png" alt="DataImpulse — Web scraping with Fast Residential Proxies ($1 per 1 GB)" width="520" />
+  </a>
+</p>
+
 Lightweight Python toolkit and experimental benchmark documenting how to fetch Google's mobile XHTML SERP **over plain HTTP, with no session cookies, no login, no headless browser, and past the page-3 login wall (~300 results)** by passing the `adtest` preview parameter trio.
 
 **Full article (Spanish):** [Google SERP sin navegador: /xhtml, gbv=1 y hosts de país](https://edudata.dev/blog/google-serp-sin-navegador-xhtml-gbv?utm_source=github&utm_medium=readme&utm_campaign=google-serp-nobrowser)
@@ -109,15 +115,7 @@ python quick_search.py "artificial intelligence" --hl en --client requests --dev
 
 ### 2. Optional proxy configuration
 
-All scripts work directly without a proxy for small tests. For larger runs, you can plug in any sticky residential proxy — the benchmarks in this repo were run using [DataImpulse](https://dataimpulse.com/?aff=bac5d002-33e1-491f-858a-6ca850abbbb0&utm_source=github&utm_campaign=google-serp-nobrowser) *(affiliate link)*:
-
-<p align="center">
-  <a href="https://dataimpulse.com/?aff=bac5d002-33e1-491f-858a-6ca850abbbb0&utm_source=github&utm_medium=banner&utm_campaign=google-serp-nobrowser">
-    <img src="assets/dataimpulse-banner.png" alt="DataImpulse — Web scraping with Fast Residential Proxies ($1 per 1 GB)" width="520" />
-  </a>
-</p>
-
-Either copy `.env.example` to `.env` (auto-loaded by `common.py` without extra dependencies) or export environment variables:
+All scripts work directly without a proxy for small tests. For larger runs, you can plug in any sticky residential proxy — the benchmarks in this repo were run using [DataImpulse](https://dataimpulse.com/?aff=bac5d002-33e1-491f-858a-6ca850abbbb0&utm_source=github&utm_campaign=google-serp-nobrowser) *(affiliate link)*. Either copy `.env.example` to `.env` (auto-loaded by `common.py` without extra dependencies) or export environment variables:
 
 ```bash
 # Option A: local .env file (git-ignored, auto-loaded)
