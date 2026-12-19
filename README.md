@@ -109,7 +109,7 @@ python quick_search.py "artificial intelligence" --hl en --client requests --dev
 
 ### 2. Optional proxy configuration
 
-All scripts work directly without a proxy for small tests. For larger runs, either copy `.env.example` to `.env` (auto-loaded by `common.py` without extra dependencies) or export environment variables:
+All scripts work directly without a proxy for small tests. For larger runs, you can plug in any sticky residential proxy — the benchmarks in this repo were run using [DataImpulse](https://dataimpulse.com/?aff=bac5d002-33e1-491f-858a-6ca850abbbb0&utm_source=github&utm_campaign=google-serp-nobrowser) *(affiliate link)*. Either copy `.env.example` to `.env` (auto-loaded by `common.py` without extra dependencies) or export environment variables:
 
 ```bash
 # Option A: local .env file (git-ignored, auto-loaded)
