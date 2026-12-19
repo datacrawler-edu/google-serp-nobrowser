@@ -2,7 +2,7 @@
 
 Lightweight Python toolkit and experimental benchmark documenting how to fetch Google's mobile XHTML SERP **over plain HTTP, with no session cookies, no login, no headless browser, and past the page-3 login wall (~300 results)** by passing the `adtest` preview parameter trio.
 
-**Full article (Spanish):** [Google SERP sin navegador: /xhtml, gbv=1 y hosts de país](https://edudata.dev/blog/google-serp-sin-navegador-xhtml-gbv)
+**Full article (Spanish):** [Google SERP sin navegador: /xhtml, gbv=1 y hosts de país](https://edudata.dev/blog/google-serp-sin-navegador-xhtml-gbv?utm_source=github&utm_medium=readme&utm_campaign=google-serp-nobrowser)
 
 > **Disclaimer:** This repository is for educational and research purposes only. `adtest=preview` is an undocumented Google parameter whose behavior, availability, and pagination depth can change at any time. No proxy credentials, personal data, or session cookies are included in this repository.
 
