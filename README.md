@@ -166,7 +166,6 @@ python -m unittest discover -s tests -v
 | `probe_alias_hosts_deep.py` | Deep pagination sweep (`start=0..320`), `title|domain` comparison, `requests` desktop check (`start=10/100/300`), and optional `--include-tail` (`start=330/400/410`). |
 | `probe_alias_hosts_same_ip.py` | Same-IP sticky variance control comparing `A`, `A_repeat`, `/xhtml`, `gbv=1`, and 7 country hosts at `start=0,10,50,100,290`. |
 | `tests/test_common.py` | Offline unit tests for URL construction, XHTML/challenge/promo parsing, normalization, overlap metrics, proxy resolution, and `.env` loading. |
-| `.github/workflows/ci.yml` | GitHub Actions workflow running syntax checks and offline unit tests on Python 3.10, 3.12, and 3.13. |
 | `docs/BENCHMARK_RESULTS.md` | Full experimental tables, methodology, failure signals, and limitations from the Dec 19, 2026 test run. |
 | `.env.example` | Placeholder-only environment variable template for optional proxies. |
 
